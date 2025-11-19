@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!doctype html>
 <html lang="en">
   <head>
@@ -11,3 +12,50 @@
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+=======
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multiplication Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        input, button {
+            padding: 8px;
+            font-size: 16px;
+        }
+        table {
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+        table, td, th {
+            border: 1px solid black;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Multiplication Table Generator</h2>
+
+    <label>Enter a number:</label>
+    <input type="number" id="num" />
+    <button onclick="printTable()">Print Table</button>
+
+    <div id="result"></div>
+
+    <script>
+        function printTable() {
+            let n = document.getElementById("num").value;
+            let output = "<h3>Table of " + n + "</h3><table>";
+
+            for (let i = 1; i <= 10; i++) {
+                output += "<tr><td>" + n + " × " + i + "</td><td>" + (n * i) + "</td></tr>";
+            }
+
+            ou
+>>>>>>> 41e58d1255cf6919983bd4766cc9c7ea45bb6f10
